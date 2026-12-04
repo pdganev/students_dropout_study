@@ -1,0 +1,12 @@
+column_a,column_b,pearson_r
+Curricular units 1st sem (credited),Curricular units 2nd sem (credited),0.9448
+Curricular units 1st sem (enrolled),Curricular units 2nd sem (enrolled),0.9426
+Curricular units 1st sem (approved),Curricular units 2nd sem (approved),0.9040
+Curricular units 1st sem (grade),Curricular units 2nd sem (grade),0.8372
+Curricular units 1st sem (evaluations),Curricular units 2nd sem (evaluations),0.7789
+Curricular units 1st sem (credited),Curricular units 1st sem (enrolled),0.7743
+Curricular units 1st sem (enrolled),Curricular units 1st sem (approved),0.7691
+Curricular units 2nd sem (approved),Curricular units 2nd sem (grade),0.7608
+Curricular units 1st sem (enrolled),Curricular units 2nd sem (credited),0.7537
+Curricular units 1st sem (approved),Curricular units 2nd sem (enrolled),0.7338
+Curricular units 2nd sem (enrolled),Curricular units 2nd sem (approved),0.7033

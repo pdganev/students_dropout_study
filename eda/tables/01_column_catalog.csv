@@ -1,0 +1,37 @@
+column,group,available_from,type,n_unique,min,max
+Marital status,Demographic,S0: at enrollment,nominal code,6,1.0000,6.0000
+Nacionality,Demographic,S0: at enrollment,nominal code,21,1.0000,109.0000
+Displaced,Demographic,S0: at enrollment,binary,2,0.0000,1.0000
+Gender,Demographic,S0: at enrollment,binary,2,0.0000,1.0000
+Age at enrollment,Demographic,S0: at enrollment,numeric,46,17.0000,70.0000
+International,Demographic,S0: at enrollment,binary,2,0.0000,1.0000
+Mother's qualification,Socio-economic,S0: at enrollment,nominal code,29,1.0000,44.0000
+Father's qualification,Socio-economic,S0: at enrollment,nominal code,34,1.0000,44.0000
+Mother's occupation,Socio-economic,S0: at enrollment,nominal code,32,0.0000,194.0000
+Father's occupation,Socio-economic,S0: at enrollment,nominal code,46,0.0000,195.0000
+Educational special needs,Socio-economic,S0: at enrollment,binary,2,0.0000,1.0000
+Debtor,Socio-economic,S0: at enrollment,binary,2,0.0000,1.0000
+Tuition fees up to date,Socio-economic,S0: at enrollment,binary,2,0.0000,1.0000
+Scholarship holder,Socio-economic,S0: at enrollment,binary,2,0.0000,1.0000
+Unemployment rate,Macroeconomic,S0: at enrollment,numeric,10,7.6000,16.2000
+Inflation rate,Macroeconomic,S0: at enrollment,numeric,9,-0.8000,3.7000
+GDP,Macroeconomic,S0: at enrollment,numeric,10,-4.0600,3.5100
+Application mode,Academic at enrollment,S0: at enrollment,nominal code,18,1.0000,57.0000
+Application order,Academic at enrollment,S0: at enrollment,ordinal,8,0.0000,9.0000
+Course,Academic at enrollment,S0: at enrollment,nominal code,17,33.0000,9991.0000
+Daytime/evening attendance,Academic at enrollment,S0: at enrollment,binary,2,0.0000,1.0000
+Previous qualification,Academic at enrollment,S0: at enrollment,nominal code,17,1.0000,43.0000
+Previous qualification (grade),Academic at enrollment,S0: at enrollment,numeric,101,95.0000,190.0000
+Admission grade,Academic at enrollment,S0: at enrollment,numeric,620,95.0000,190.0000
+Curricular units 1st sem (credited),Semester 1,S1: end of 1st semester,numeric,21,0.0000,20.0000
+Curricular units 1st sem (enrolled),Semester 1,S1: end of 1st semester,numeric,23,0.0000,26.0000
+Curricular units 1st sem (evaluations),Semester 1,S1: end of 1st semester,numeric,35,0.0000,45.0000
+Curricular units 1st sem (approved),Semester 1,S1: end of 1st semester,numeric,23,0.0000,26.0000
+Curricular units 1st sem (grade),Semester 1,S1: end of 1st semester,numeric,805,0.0000,18.8750
+Curricular units 1st sem (without evaluations),Semester 1,S1: end of 1st semester,numeric,11,0.0000,12.0000
+Curricular units 2nd sem (credited),Semester 2,S2: end of 2nd semester,numeric,19,0.0000,19.0000
+Curricular units 2nd sem (enrolled),Semester 2,S2: end of 2nd semester,numeric,22,0.0000,23.0000
+Curricular units 2nd sem (evaluations),Semester 2,S2: end of 2nd semester,numeric,30,0.0000,33.0000
+Curricular units 2nd sem (approved),Semester 2,S2: end of 2nd semester,numeric,20,0.0000,20.0000
+Curricular units 2nd sem (grade),Semester 2,S2: end of 2nd semester,numeric,786,0.0000,18.5714
+Curricular units 2nd sem (without evaluations),Semester 2,S2: end of 2nd semester,numeric,10,0.0000,12.0000

@@ -1,0 +1,163 @@
+model,later,earlier,contrast,later_moment,earlier_moment,metric,gain,ci95_low,ci95_high,interval_excludes_0,folds_later_ahead,n_folds
+LightGBM,S1,S0,S1 minus S0,After semester 1,At enrollment,macro_f1,0.1103,0.0948,0.1257,True,15,15
+LightGBM,S1,S0,S1 minus S0,After semester 1,At enrollment,macro_precision,0.1104,0.0964,0.1245,True,15,15
+LightGBM,S1,S0,S1 minus S0,After semester 1,At enrollment,macro_recall,0.1078,0.0913,0.1244,True,15,15
+LightGBM,S1,S0,S1 minus S0,After semester 1,At enrollment,precision_Dropout,0.1407,0.1156,0.1659,True,15,15
+LightGBM,S1,S0,S1 minus S0,After semester 1,At enrollment,recall_Dropout,0.0970,0.0615,0.1326,True,15,15
+LightGBM,S1,S0,S1 minus S0,After semester 1,At enrollment,precision_Enrolled,0.1073,0.0737,0.1408,True,15,15
+LightGBM,S1,S0,S1 minus S0,After semester 1,At enrollment,recall_Enrolled,0.0950,0.0422,0.1479,True,15,15
+LightGBM,S1,S0,S1 minus S0,After semester 1,At enrollment,precision_Graduate,0.0833,0.0604,0.1062,True,15,15
+LightGBM,S1,S0,S1 minus S0,After semester 1,At enrollment,recall_Graduate,0.1315,0.0961,0.1668,True,15,15
+LightGBM,S2,S1,S2 minus S1,After semester 2,After semester 1,macro_f1,0.0276,0.0137,0.0415,True,15,15
+LightGBM,S2,S1,S2 minus S1,After semester 2,After semester 1,macro_precision,0.0270,0.0133,0.0408,True,15,15
+LightGBM,S2,S1,S2 minus S1,After semester 2,After semester 1,macro_recall,0.0281,0.0154,0.0408,True,15,15
+LightGBM,S2,S1,S2 minus S1,After semester 2,After semester 1,precision_Dropout,0.0253,0.0078,0.0429,True,14,15
+LightGBM,S2,S1,S2 minus S1,After semester 2,After semester 1,recall_Dropout,0.0282,0.0006,0.0557,True,14,15
+LightGBM,S2,S1,S2 minus S1,After semester 2,After semester 1,precision_Enrolled,0.0352,0.0028,0.0675,True,14,15
+LightGBM,S2,S1,S2 minus S1,After semester 2,After semester 1,recall_Enrolled,0.0357,0.0048,0.0666,True,14,15
+LightGBM,S2,S1,S2 minus S1,After semester 2,After semester 1,precision_Graduate,0.0206,0.0066,0.0347,True,15,15
+LightGBM,S2,S1,S2 minus S1,After semester 2,After semester 1,recall_Graduate,0.0204,-0.0062,0.0469,False,13,15
+LightGBM,S2,S0,S2 minus S0,After semester 2,At enrollment,macro_f1,0.1379,0.1250,0.1507,True,15,15
+LightGBM,S2,S0,S2 minus S0,After semester 2,At enrollment,macro_precision,0.1375,0.1257,0.1493,True,15,15
+LightGBM,S2,S0,S2 minus S0,After semester 2,At enrollment,macro_recall,0.1359,0.1228,0.1491,True,15,15
+LightGBM,S2,S0,S2 minus S0,After semester 2,At enrollment,precision_Dropout,0.1661,0.1446,0.1876,True,15,15
+LightGBM,S2,S0,S2 minus S0,After semester 2,At enrollment,recall_Dropout,0.1252,0.0808,0.1696,True,15,15
+LightGBM,S2,S0,S2 minus S0,After semester 2,At enrollment,precision_Enrolled,0.1424,0.1073,0.1776,True,15,15
+LightGBM,S2,S0,S2 minus S0,After semester 2,At enrollment,recall_Enrolled,0.1307,0.0907,0.1707,True,15,15
+LightGBM,S2,S0,S2 minus S0,After semester 2,At enrollment,precision_Graduate,0.1040,0.0835,0.1244,True,15,15
+LightGBM,S2,S0,S2 minus S0,After semester 2,At enrollment,recall_Graduate,0.1518,0.1216,0.1821,True,15,15
+XGBoost,S1,S0,S1 minus S0,After semester 1,At enrollment,macro_f1,0.1002,0.0850,0.1154,True,15,15
+XGBoost,S1,S0,S1 minus S0,After semester 1,At enrollment,macro_precision,0.1029,0.0877,0.1182,True,15,15
+XGBoost,S1,S0,S1 minus S0,After semester 1,At enrollment,macro_recall,0.0979,0.0813,0.1144,True,15,15
+XGBoost,S1,S0,S1 minus S0,After semester 1,At enrollment,precision_Dropout,0.1445,0.1136,0.1753,True,15,15
+XGBoost,S1,S0,S1 minus S0,After semester 1,At enrollment,recall_Dropout,0.0906,0.0614,0.1197,True,15,15
+XGBoost,S1,S0,S1 minus S0,After semester 1,At enrollment,precision_Enrolled,0.0891,0.0622,0.1161,True,15,15
+XGBoost,S1,S0,S1 minus S0,After semester 1,At enrollment,recall_Enrolled,0.0861,0.0429,0.1293,True,15,15
+XGBoost,S1,S0,S1 minus S0,After semester 1,At enrollment,precision_Graduate,0.0751,0.0516,0.0987,True,15,15
+XGBoost,S1,S0,S1 minus S0,After semester 1,At enrollment,recall_Graduate,0.1170,0.0877,0.1462,True,15,15
+XGBoost,S2,S1,S2 minus S1,After semester 2,After semester 1,macro_f1,0.0344,0.0189,0.0500,True,15,15
+XGBoost,S2,S1,S2 minus S1,After semester 2,After semester 1,macro_precision,0.0343,0.0185,0.0502,True,15,15
+XGBoost,S2,S1,S2 minus S1,After semester 2,After semester 1,macro_recall,0.0342,0.0179,0.0505,True,15,15
+XGBoost,S2,S1,S2 minus S1,After semester 2,After semester 1,precision_Dropout,0.0341,0.0074,0.0608,True,14,15
+XGBoost,S2,S1,S2 minus S1,After semester 2,After semester 1,recall_Dropout,0.0305,0.0145,0.0465,True,15,15
+XGBoost,S2,S1,S2 minus S1,After semester 2,After semester 1,precision_Enrolled,0.0457,0.0185,0.0728,True,15,15
+XGBoost,S2,S1,S2 minus S1,After semester 2,After semester 1,recall_Enrolled,0.0415,-0.0014,0.0843,False,13,15
+XGBoost,S2,S1,S2 minus S1,After semester 2,After semester 1,precision_Graduate,0.0232,0.0060,0.0404,True,15,15
+XGBoost,S2,S1,S2 minus S1,After semester 2,After semester 1,recall_Graduate,0.0306,0.0087,0.0524,True,15,15
+XGBoost,S2,S0,S2 minus S0,After semester 2,At enrollment,macro_f1,0.1346,0.1146,0.1547,True,15,15
+XGBoost,S2,S0,S2 minus S0,After semester 2,At enrollment,macro_precision,0.1372,0.1169,0.1576,True,15,15
+XGBoost,S2,S0,S2 minus S0,After semester 2,At enrollment,macro_recall,0.1320,0.1110,0.1531,True,15,15
+XGBoost,S2,S0,S2 minus S0,After semester 2,At enrollment,precision_Dropout,0.1785,0.1449,0.2122,True,15,15
+XGBoost,S2,S0,S2 minus S0,After semester 2,At enrollment,recall_Dropout,0.1211,0.0898,0.1524,True,15,15
+XGBoost,S2,S0,S2 minus S0,After semester 2,At enrollment,precision_Enrolled,0.1348,0.0968,0.1728,True,15,15
+XGBoost,S2,S0,S2 minus S0,After semester 2,At enrollment,recall_Enrolled,0.1276,0.0783,0.1768,True,15,15
+XGBoost,S2,S0,S2 minus S0,After semester 2,At enrollment,precision_Graduate,0.0984,0.0754,0.1213,True,15,15
+XGBoost,S2,S0,S2 minus S0,After semester 2,At enrollment,recall_Graduate,0.1475,0.1221,0.1729,True,15,15
+RandomForest,S1,S0,S1 minus S0,After semester 1,At enrollment,macro_f1,0.1101,0.0888,0.1314,True,15,15
+RandomForest,S1,S0,S1 minus S0,After semester 1,At enrollment,macro_precision,0.1132,0.0924,0.1341,True,15,15
+RandomForest,S1,S0,S1 minus S0,After semester 1,At enrollment,macro_recall,0.1080,0.0869,0.1290,True,15,15
+RandomForest,S1,S0,S1 minus S0,After semester 1,At enrollment,precision_Dropout,0.1732,0.1297,0.2167,True,15,15
+RandomForest,S1,S0,S1 minus S0,After semester 1,At enrollment,recall_Dropout,0.0821,0.0441,0.1201,True,15,15
+RandomForest,S1,S0,S1 minus S0,After semester 1,At enrollment,precision_Enrolled,0.0805,0.0398,0.1211,True,15,15
+RandomForest,S1,S0,S1 minus S0,After semester 1,At enrollment,recall_Enrolled,0.1281,0.0777,0.1784,True,15,15
+RandomForest,S1,S0,S1 minus S0,After semester 1,At enrollment,precision_Graduate,0.0861,0.0623,0.1098,True,15,15
+RandomForest,S1,S0,S1 minus S0,After semester 1,At enrollment,recall_Graduate,0.1137,0.0760,0.1515,True,15,15
+RandomForest,S2,S1,S2 minus S1,After semester 2,After semester 1,macro_f1,0.0359,0.0139,0.0578,True,15,15
+RandomForest,S2,S1,S2 minus S1,After semester 2,After semester 1,macro_precision,0.0385,0.0165,0.0605,True,15,15
+RandomForest,S2,S1,S2 minus S1,After semester 2,After semester 1,macro_recall,0.0356,0.0133,0.0579,True,15,15
+RandomForest,S2,S1,S2 minus S1,After semester 2,After semester 1,precision_Dropout,0.0463,0.0231,0.0695,True,15,15
+RandomForest,S2,S1,S2 minus S1,After semester 2,After semester 1,recall_Dropout,0.0106,-0.0169,0.0380,False,8,15
+RandomForest,S2,S1,S2 minus S1,After semester 2,After semester 1,precision_Enrolled,0.0502,0.0047,0.0957,True,14,15
+RandomForest,S2,S1,S2 minus S1,After semester 2,After semester 1,recall_Enrolled,0.0656,0.0084,0.1228,True,14,15
+RandomForest,S2,S1,S2 minus S1,After semester 2,After semester 1,precision_Graduate,0.0191,0.0089,0.0293,True,14,15
+RandomForest,S2,S1,S2 minus S1,After semester 2,After semester 1,recall_Graduate,0.0306,0.0083,0.0529,True,14,15
+RandomForest,S2,S0,S2 minus S0,After semester 2,At enrollment,macro_f1,0.1460,0.1110,0.1810,True,15,15
+RandomForest,S2,S0,S2 minus S0,After semester 2,At enrollment,macro_precision,0.1518,0.1161,0.1875,True,15,15
+RandomForest,S2,S0,S2 minus S0,After semester 2,At enrollment,macro_recall,0.1436,0.1086,0.1785,True,15,15
+RandomForest,S2,S0,S2 minus S0,After semester 2,At enrollment,precision_Dropout,0.2195,0.1740,0.2650,True,15,15
+RandomForest,S2,S0,S2 minus S0,After semester 2,At enrollment,recall_Dropout,0.0927,0.0473,0.1380,True,15,15
+RandomForest,S2,S0,S2 minus S0,After semester 2,At enrollment,precision_Enrolled,0.1307,0.0606,0.2007,True,15,15
+RandomForest,S2,S0,S2 minus S0,After semester 2,At enrollment,recall_Enrolled,0.1937,0.1168,0.2706,True,15,15
+RandomForest,S2,S0,S2 minus S0,After semester 2,At enrollment,precision_Graduate,0.1052,0.0778,0.1326,True,15,15
+RandomForest,S2,S0,S2 minus S0,After semester 2,At enrollment,recall_Graduate,0.1443,0.1107,0.1778,True,15,15
+LogisticRegression,S1,S0,S1 minus S0,After semester 1,At enrollment,macro_f1,0.1036,0.0847,0.1226,True,15,15
+LogisticRegression,S1,S0,S1 minus S0,After semester 1,At enrollment,macro_precision,0.1013,0.0827,0.1198,True,15,15
+LogisticRegression,S1,S0,S1 minus S0,After semester 1,At enrollment,macro_recall,0.1004,0.0802,0.1206,True,15,15
+LogisticRegression,S1,S0,S1 minus S0,After semester 1,At enrollment,precision_Dropout,0.1327,0.0966,0.1688,True,15,15
+LogisticRegression,S1,S0,S1 minus S0,After semester 1,At enrollment,recall_Dropout,0.1067,0.0730,0.1405,True,15,15
+LogisticRegression,S1,S0,S1 minus S0,After semester 1,At enrollment,precision_Enrolled,0.0873,0.0604,0.1143,True,15,15
+LogisticRegression,S1,S0,S1 minus S0,After semester 1,At enrollment,recall_Enrolled,0.0630,0.0134,0.1126,True,14,15
+LogisticRegression,S1,S0,S1 minus S0,After semester 1,At enrollment,precision_Graduate,0.0838,0.0599,0.1077,True,15,15
+LogisticRegression,S1,S0,S1 minus S0,After semester 1,At enrollment,recall_Graduate,0.1315,0.0971,0.1658,True,15,15
+LogisticRegression,S2,S1,S2 minus S1,After semester 2,After semester 1,macro_f1,0.0361,0.0174,0.0548,True,15,15
+LogisticRegression,S2,S1,S2 minus S1,After semester 2,After semester 1,macro_precision,0.0340,0.0176,0.0503,True,15,15
+LogisticRegression,S2,S1,S2 minus S1,After semester 2,After semester 1,macro_recall,0.0366,0.0179,0.0552,True,15,15
+LogisticRegression,S2,S1,S2 minus S1,After semester 2,After semester 1,precision_Dropout,0.0284,0.0051,0.0517,True,13,15
+LogisticRegression,S2,S1,S2 minus S1,After semester 2,After semester 1,recall_Dropout,0.0364,0.0039,0.0688,True,13,15
+LogisticRegression,S2,S1,S2 minus S1,After semester 2,After semester 1,precision_Enrolled,0.0473,0.0112,0.0833,True,14,15
+LogisticRegression,S2,S1,S2 minus S1,After semester 2,After semester 1,recall_Enrolled,0.0399,0.0131,0.0666,True,15,15
+LogisticRegression,S2,S1,S2 minus S1,After semester 2,After semester 1,precision_Graduate,0.0262,0.0118,0.0406,True,15,15
+LogisticRegression,S2,S1,S2 minus S1,After semester 2,After semester 1,recall_Graduate,0.0334,0.0123,0.0545,True,15,15
+LogisticRegression,S2,S0,S2 minus S0,After semester 2,At enrollment,macro_f1,0.1398,0.1132,0.1664,True,15,15
+LogisticRegression,S2,S0,S2 minus S0,After semester 2,At enrollment,macro_precision,0.1353,0.1100,0.1605,True,15,15
+LogisticRegression,S2,S0,S2 minus S0,After semester 2,At enrollment,macro_recall,0.1369,0.1101,0.1638,True,15,15
+LogisticRegression,S2,S0,S2 minus S0,After semester 2,At enrollment,precision_Dropout,0.1611,0.1186,0.2037,True,15,15
+LogisticRegression,S2,S0,S2 minus S0,After semester 2,At enrollment,recall_Dropout,0.1431,0.0936,0.1926,True,15,15
+LogisticRegression,S2,S0,S2 minus S0,After semester 2,At enrollment,precision_Enrolled,0.1346,0.0935,0.1757,True,15,15
+LogisticRegression,S2,S0,S2 minus S0,After semester 2,At enrollment,recall_Enrolled,0.1029,0.0538,0.1519,True,15,15
+LogisticRegression,S2,S0,S2 minus S0,After semester 2,At enrollment,precision_Graduate,0.1100,0.0867,0.1333,True,15,15
+LogisticRegression,S2,S0,S2 minus S0,After semester 2,At enrollment,recall_Graduate,0.1649,0.1288,0.2009,True,15,15
+DecisionTree,S1,S0,S1 minus S0,After semester 1,At enrollment,macro_f1,0.1070,0.0729,0.1410,True,15,15
+DecisionTree,S1,S0,S1 minus S0,After semester 1,At enrollment,macro_precision,0.0970,0.0718,0.1221,True,15,15
+DecisionTree,S1,S0,S1 minus S0,After semester 1,At enrollment,macro_recall,0.1071,0.0751,0.1391,True,15,15
+DecisionTree,S1,S0,S1 minus S0,After semester 1,At enrollment,precision_Dropout,0.1028,0.0535,0.1521,True,15,15
+DecisionTree,S1,S0,S1 minus S0,After semester 1,At enrollment,recall_Dropout,0.1050,0.0000,0.2099,True,13,15
+DecisionTree,S1,S0,S1 minus S0,After semester 1,At enrollment,precision_Enrolled,0.0944,0.0577,0.1311,True,15,15
+DecisionTree,S1,S0,S1 minus S0,After semester 1,At enrollment,recall_Enrolled,0.0803,-0.0223,0.1829,False,11,15
+DecisionTree,S1,S0,S1 minus S0,After semester 1,At enrollment,precision_Graduate,0.0936,0.0588,0.1285,True,15,15
+DecisionTree,S1,S0,S1 minus S0,After semester 1,At enrollment,recall_Graduate,0.1360,0.0532,0.2188,True,14,15
+DecisionTree,S2,S1,S2 minus S1,After semester 2,After semester 1,macro_f1,0.0420,0.0194,0.0646,True,15,15
+DecisionTree,S2,S1,S2 minus S1,After semester 2,After semester 1,macro_precision,0.0480,0.0309,0.0650,True,15,15
+DecisionTree,S2,S1,S2 minus S1,After semester 2,After semester 1,macro_recall,0.0439,0.0220,0.0659,True,15,15
+DecisionTree,S2,S1,S2 minus S1,After semester 2,After semester 1,precision_Dropout,0.0903,0.0479,0.1326,True,15,15
+DecisionTree,S2,S1,S2 minus S1,After semester 2,After semester 1,recall_Dropout,0.0176,-0.0679,0.1031,False,7,15
+DecisionTree,S2,S1,S2 minus S1,After semester 2,After semester 1,precision_Enrolled,0.0361,-0.0048,0.0770,False,13,15
+DecisionTree,S2,S1,S2 minus S1,After semester 2,After semester 1,recall_Enrolled,0.0814,0.0012,0.1615,True,13,15
+DecisionTree,S2,S1,S2 minus S1,After semester 2,After semester 1,precision_Graduate,0.0175,-0.0053,0.0403,False,13,15
+DecisionTree,S2,S1,S2 minus S1,After semester 2,After semester 1,recall_Graduate,0.0328,-0.0226,0.0883,False,13,15
+DecisionTree,S2,S0,S2 minus S0,After semester 2,At enrollment,macro_f1,0.1490,0.1123,0.1856,True,15,15
+DecisionTree,S2,S0,S2 minus S0,After semester 2,At enrollment,macro_precision,0.1449,0.1127,0.1771,True,15,15
+DecisionTree,S2,S0,S2 minus S0,After semester 2,At enrollment,macro_recall,0.1510,0.1114,0.1907,True,15,15
+DecisionTree,S2,S0,S2 minus S0,After semester 2,At enrollment,precision_Dropout,0.1931,0.1409,0.2453,True,15,15
+DecisionTree,S2,S0,S2 minus S0,After semester 2,At enrollment,recall_Dropout,0.1226,0.0595,0.1857,True,15,15
+DecisionTree,S2,S0,S2 minus S0,After semester 2,At enrollment,precision_Enrolled,0.1305,0.0769,0.1841,True,15,15
+DecisionTree,S2,S0,S2 minus S0,After semester 2,At enrollment,recall_Enrolled,0.1617,0.0695,0.2539,True,15,15
+DecisionTree,S2,S0,S2 minus S0,After semester 2,At enrollment,precision_Graduate,0.1112,0.0748,0.1475,True,15,15
+DecisionTree,S2,S0,S2 minus S0,After semester 2,At enrollment,recall_Graduate,0.1688,0.1043,0.2334,True,15,15
+KNN,S1,S0,S1 minus S0,After semester 1,At enrollment,macro_f1,0.0861,0.0605,0.1117,True,15,15
+KNN,S1,S0,S1 minus S0,After semester 1,At enrollment,macro_precision,0.1029,0.0701,0.1357,True,15,15
+KNN,S1,S0,S1 minus S0,After semester 1,At enrollment,macro_recall,0.0790,0.0566,0.1014,True,15,15
+KNN,S1,S0,S1 minus S0,After semester 1,At enrollment,precision_Dropout,0.1553,0.1167,0.1940,True,15,15
+KNN,S1,S0,S1 minus S0,After semester 1,At enrollment,recall_Dropout,0.0836,0.0554,0.1117,True,15,15
+KNN,S1,S0,S1 minus S0,After semester 1,At enrollment,precision_Enrolled,0.1004,0.0368,0.1640,True,14,15
+KNN,S1,S0,S1 minus S0,After semester 1,At enrollment,recall_Enrolled,0.0593,0.0245,0.0941,True,15,15
+KNN,S1,S0,S1 minus S0,After semester 1,At enrollment,precision_Graduate,0.0530,0.0369,0.0690,True,15,15
+KNN,S1,S0,S1 minus S0,After semester 1,At enrollment,recall_Graduate,0.0941,0.0722,0.1161,True,15,15
+KNN,S2,S1,S2 minus S1,After semester 2,After semester 1,macro_f1,0.0468,0.0295,0.0641,True,15,15
+KNN,S2,S1,S2 minus S1,After semester 2,After semester 1,macro_precision,0.0531,0.0346,0.0717,True,15,15
+KNN,S2,S1,S2 minus S1,After semester 2,After semester 1,macro_recall,0.0422,0.0267,0.0577,True,15,15
+KNN,S2,S1,S2 minus S1,After semester 2,After semester 1,precision_Dropout,0.0457,0.0255,0.0660,True,15,15
+KNN,S2,S1,S2 minus S1,After semester 2,After semester 1,recall_Dropout,0.0355,0.0104,0.0605,True,15,15
+KNN,S2,S1,S2 minus S1,After semester 2,After semester 1,precision_Enrolled,0.0845,0.0389,0.1302,True,15,15
+KNN,S2,S1,S2 minus S1,After semester 2,After semester 1,recall_Enrolled,0.0593,0.0207,0.0980,True,15,15
+KNN,S2,S1,S2 minus S1,After semester 2,After semester 1,precision_Graduate,0.0291,0.0161,0.0421,True,15,15
+KNN,S2,S1,S2 minus S1,After semester 2,After semester 1,recall_Graduate,0.0319,0.0141,0.0496,True,15,15
+KNN,S2,S0,S2 minus S0,After semester 2,At enrollment,macro_f1,0.1329,0.1062,0.1596,True,15,15
+KNN,S2,S0,S2 minus S0,After semester 2,At enrollment,macro_precision,0.1560,0.1236,0.1885,True,15,15
+KNN,S2,S0,S2 minus S0,After semester 2,At enrollment,macro_recall,0.1212,0.0970,0.1455,True,15,15
+KNN,S2,S0,S2 minus S0,After semester 2,At enrollment,precision_Dropout,0.2011,0.1546,0.2476,True,15,15
+KNN,S2,S0,S2 minus S0,After semester 2,At enrollment,recall_Dropout,0.1190,0.0763,0.1618,True,15,15
+KNN,S2,S0,S2 minus S0,After semester 2,At enrollment,precision_Enrolled,0.1849,0.1176,0.2523,True,15,15
+KNN,S2,S0,S2 minus S0,After semester 2,At enrollment,recall_Enrolled,0.1186,0.0730,0.1643,True,15,15
+KNN,S2,S0,S2 minus S0,After semester 2,At enrollment,precision_Graduate,0.0821,0.0633,0.1009,True,15,15
+KNN,S2,S0,S2 minus S0,After semester 2,At enrollment,recall_Graduate,0.1260,0.1020,0.1500,True,15,15

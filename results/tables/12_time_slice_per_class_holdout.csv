@@ -1,0 +1,55 @@
+model,slice,moment,class,precision,recall,f1,support
+LightGBM,S0,At enrollment,Dropout,0.6561,0.5845,0.6182,284
+LightGBM,S0,At enrollment,Enrolled,0.3083,0.4654,0.3709,159
+LightGBM,S0,At enrollment,Graduate,0.7143,0.6335,0.6715,442
+LightGBM,S1,After semester 1,Dropout,0.7717,0.6901,0.7286,284
+LightGBM,S1,After semester 1,Enrolled,0.4055,0.5535,0.4681,159
+LightGBM,S1,After semester 1,Graduate,0.8309,0.7783,0.8037,442
+LightGBM,S2,After semester 2,Dropout,0.7912,0.6937,0.7392,284
+LightGBM,S2,After semester 2,Enrolled,0.4182,0.5786,0.4855,159
+LightGBM,S2,After semester 2,Graduate,0.8582,0.8077,0.8322,442
+XGBoost,S0,At enrollment,Dropout,0.6395,0.5810,0.6089,284
+XGBoost,S0,At enrollment,Enrolled,0.3231,0.4654,0.3814,159
+XGBoost,S0,At enrollment,Graduate,0.7136,0.6425,0.6762,442
+XGBoost,S1,After semester 1,Dropout,0.7846,0.6796,0.7283,284
+XGBoost,S1,After semester 1,Enrolled,0.4131,0.5535,0.4731,159
+XGBoost,S1,After semester 1,Graduate,0.8310,0.8009,0.8157,442
+XGBoost,S2,After semester 2,Dropout,0.7967,0.6901,0.7396,284
+XGBoost,S2,After semester 2,Enrolled,0.4272,0.5723,0.4892,159
+XGBoost,S2,After semester 2,Graduate,0.8521,0.8213,0.8364,442
+RandomForest,S0,At enrollment,Dropout,0.6122,0.6338,0.6228,284
+RandomForest,S0,At enrollment,Enrolled,0.3312,0.3270,0.3291,159
+RandomForest,S0,At enrollment,Graduate,0.7051,0.6923,0.6986,442
+RandomForest,S1,After semester 1,Dropout,0.7569,0.6796,0.7161,284
+RandomForest,S1,After semester 1,Enrolled,0.4144,0.4717,0.4412,159
+RandomForest,S1,After semester 1,Graduate,0.8151,0.8281,0.8215,442
+RandomForest,S2,After semester 2,Dropout,0.8228,0.6866,0.7486,284
+RandomForest,S2,After semester 2,Enrolled,0.4772,0.5912,0.5281,159
+RandomForest,S2,After semester 2,Graduate,0.8426,0.8597,0.8511,442
+LogisticRegression,S0,At enrollment,Dropout,0.6844,0.5880,0.6326,284
+LogisticRegression,S0,At enrollment,Enrolled,0.3051,0.5220,0.3852,159
+LogisticRegression,S0,At enrollment,Graduate,0.7100,0.5928,0.6461,442
+LogisticRegression,S1,After semester 1,Dropout,0.7846,0.6796,0.7283,284
+LogisticRegression,S1,After semester 1,Enrolled,0.3830,0.5660,0.4569,159
+LogisticRegression,S1,After semester 1,Graduate,0.8292,0.7579,0.7920,442
+LogisticRegression,S2,After semester 2,Dropout,0.8117,0.6831,0.7419,284
+LogisticRegression,S2,After semester 2,Enrolled,0.4174,0.6352,0.5037,159
+LogisticRegression,S2,After semester 2,Graduate,0.8589,0.7851,0.8203,442
+DecisionTree,S0,At enrollment,Dropout,0.6468,0.5352,0.5857,284
+DecisionTree,S0,At enrollment,Enrolled,0.2646,0.4843,0.3422,159
+DecisionTree,S0,At enrollment,Graduate,0.6964,0.5656,0.6242,442
+DecisionTree,S1,After semester 1,Dropout,0.8155,0.5915,0.6857,284
+DecisionTree,S1,After semester 1,Enrolled,0.3191,0.6101,0.4190,159
+DecisionTree,S1,After semester 1,Graduate,0.8213,0.6968,0.7540,442
+DecisionTree,S2,After semester 2,Dropout,0.8400,0.6655,0.7426,284
+DecisionTree,S2,After semester 2,Enrolled,0.3629,0.5660,0.4423,159
+DecisionTree,S2,After semester 2,Graduate,0.8131,0.7579,0.7845,442
+KNN,S0,At enrollment,Dropout,0.5941,0.5000,0.5430,284
+KNN,S0,At enrollment,Enrolled,0.3333,0.2138,0.2605,159
+KNN,S0,At enrollment,Graduate,0.6415,0.7896,0.7079,442
+KNN,S1,After semester 1,Dropout,0.7634,0.6021,0.6732,284
+KNN,S1,After semester 1,Enrolled,0.3776,0.2327,0.2879,159
+KNN,S1,After semester 1,Graduate,0.6963,0.8869,0.7801,442
+KNN,S2,After semester 2,Dropout,0.8084,0.6092,0.6948,284
+KNN,S2,After semester 2,Enrolled,0.4196,0.2956,0.3469,159
+KNN,S2,After semester 2,Graduate,0.7227,0.9140,0.8072,442

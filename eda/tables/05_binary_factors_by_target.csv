@@ -1,0 +1,13 @@
+column,value,label,n,Dropout_share,Enrolled_share,Graduate_share
+Gender,0,Female,2868,0.2510,0.1698,0.5791
+Gender,1,Male,1556,0.4505,0.1973,0.3522
+Scholarship holder,0,No scholarship,3325,0.3871,0.1997,0.4132
+Scholarship holder,1,Scholarship,1099,0.1219,0.1183,0.7598
+Tuition fees up to date,0,Fees NOT paid,528,0.8655,0.0795,0.0549
+Tuition fees up to date,1,Fees paid,3896,0.2474,0.1930,0.5595
+Debtor,0,Not debtor,3921,0.2828,0.1795,0.5376
+Debtor,1,Debtor,503,0.6203,0.1789,0.2008
+Daytime/evening attendance,0,Evening,483,0.4286,0.1553,0.4161
+Daytime/evening attendance,1,Daytime,3941,0.3080,0.1824,0.5095
+Displaced,0,Not displaced,1998,0.3764,0.1807,0.4429
+Displaced,1,Displaced,2426,0.2758,0.1785,0.5458

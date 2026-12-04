@@ -1,0 +1,6 @@
+best_model,model,best_minus_model,ci95_low,ci95_high,best_significantly_better
+LightGBM,XGBoost,0.0003,-0.0132,0.0138,False
+LightGBM,RandomForest,0.0134,-0.0053,0.0321,False
+LightGBM,LogisticRegression,0.0147,-0.0020,0.0313,False
+LightGBM,DecisionTree,0.0551,0.0328,0.0773,True
+LightGBM,KNN,0.0977,0.0778,0.1176,True

@@ -1,0 +1,24 @@
+# Recreated by python run_all.py (models, CV cache, split, fitted pipelines).
+artifacts/
+
+# Optional tables from experiments/unfinished_units.py --save
+experiments/out/
+
+# Python
+__pycache__/
+*.py[cod]
+*.egg-info/
+.venv/
+venv/
+env/
+
+# Notebooks, editors, local environment
+.ipynb_checkpoints/
+.env
+.idea/
+.vscode/
+
+# OS
+.DS_Store
+Thumbs.db
+Desktop.ini

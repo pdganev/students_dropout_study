@@ -1,0 +1,11 @@
+feature_set,n_columns,macro_f1_mean,macro_f1_std,f1_Dropout,f1_Enrolled,f1_Graduate
+Baseline (most frequent class),0,0.2220,0.0002,0.0000,0.0000,0.6661
+Only Demographic,6,0.4597,0.0118,0.5007,0.2335,0.6451
+Only Socio-economic,8,0.4952,0.0178,0.5682,0.3428,0.5748
+Only Macroeconomic,3,0.3376,0.0144,0.2503,0.2783,0.4882
+Only Academic at enrollment,7,0.4885,0.0152,0.4995,0.3377,0.6286
+Only Semester 1,6,0.6179,0.0091,0.6722,0.3928,0.7884
+Only Semester 2,6,0.6609,0.0129,0.7141,0.4571,0.8120
+S0: at enrollment,24,0.5632,0.0137,0.6236,0.3788,0.6880
+S1: end of 1st semester,30,0.6745,0.0146,0.7432,0.4731,0.8073
+S2: end of 2nd semester,36,0.7081,0.0159,0.7778,0.5153,0.8311

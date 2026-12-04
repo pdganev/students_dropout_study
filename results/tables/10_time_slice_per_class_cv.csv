@@ -1,0 +1,163 @@
+model,slice,moment,class,metric,mean,ci95_low,ci95_high
+LightGBM,S0,At enrollment,Dropout,precision,0.6687,0.6295,0.7079
+LightGBM,S0,At enrollment,Dropout,recall,0.6239,0.5698,0.6780
+LightGBM,S0,At enrollment,Dropout,f1,0.6446,0.6078,0.6813
+LightGBM,S0,At enrollment,Enrolled,precision,0.3605,0.3336,0.3873
+LightGBM,S0,At enrollment,Enrolled,recall,0.4798,0.4311,0.5284
+LightGBM,S0,At enrollment,Enrolled,f1,0.4111,0.3810,0.4412
+LightGBM,S0,At enrollment,Graduate,precision,0.7491,0.7270,0.7711
+LightGBM,S0,At enrollment,Graduate,recall,0.6906,0.6614,0.7199
+LightGBM,S0,At enrollment,Graduate,f1,0.7184,0.6991,0.7376
+LightGBM,S1,After semester 1,Dropout,precision,0.8094,0.7712,0.8476
+LightGBM,S1,After semester 1,Dropout,recall,0.7209,0.6745,0.7673
+LightGBM,S1,After semester 1,Dropout,f1,0.7623,0.7237,0.8009
+LightGBM,S1,After semester 1,Enrolled,precision,0.4677,0.4393,0.4962
+LightGBM,S1,After semester 1,Enrolled,recall,0.5748,0.5269,0.6227
+LightGBM,S1,After semester 1,Enrolled,f1,0.5155,0.4813,0.5497
+LightGBM,S1,After semester 1,Graduate,precision,0.8324,0.8169,0.8480
+LightGBM,S1,After semester 1,Graduate,recall,0.8221,0.7964,0.8478
+LightGBM,S1,After semester 1,Graduate,f1,0.8270,0.8133,0.8407
+LightGBM,S2,After semester 2,Dropout,precision,0.8348,0.7988,0.8707
+LightGBM,S2,After semester 2,Dropout,recall,0.7491,0.7032,0.7949
+LightGBM,S2,After semester 2,Dropout,f1,0.7892,0.7531,0.8253
+LightGBM,S2,After semester 2,Enrolled,precision,0.5029,0.4631,0.5427
+LightGBM,S2,After semester 2,Enrolled,recall,0.6105,0.5697,0.6513
+LightGBM,S2,After semester 2,Enrolled,f1,0.5509,0.5178,0.5840
+LightGBM,S2,After semester 2,Graduate,precision,0.8530,0.8368,0.8692
+LightGBM,S2,After semester 2,Graduate,recall,0.8425,0.8100,0.8750
+LightGBM,S2,After semester 2,Graduate,f1,0.8475,0.8273,0.8678
+XGBoost,S0,At enrollment,Dropout,precision,0.6631,0.6284,0.6977
+XGBoost,S0,At enrollment,Dropout,recall,0.6265,0.5791,0.6739
+XGBoost,S0,At enrollment,Dropout,f1,0.6437,0.6090,0.6783
+XGBoost,S0,At enrollment,Enrolled,precision,0.3742,0.3461,0.4023
+XGBoost,S0,At enrollment,Enrolled,recall,0.4583,0.4214,0.4951
+XGBoost,S0,At enrollment,Enrolled,f1,0.4117,0.3830,0.4403
+XGBoost,S0,At enrollment,Graduate,precision,0.7455,0.7240,0.7670
+XGBoost,S0,At enrollment,Graduate,recall,0.7106,0.6849,0.7363
+XGBoost,S0,At enrollment,Graduate,f1,0.7274,0.7088,0.7461
+XGBoost,S1,After semester 1,Dropout,precision,0.8075,0.7690,0.8460
+XGBoost,S1,After semester 1,Dropout,recall,0.7171,0.6723,0.7619
+XGBoost,S1,After semester 1,Dropout,f1,0.7592,0.7225,0.7958
+XGBoost,S1,After semester 1,Enrolled,precision,0.4633,0.4351,0.4915
+XGBoost,S1,After semester 1,Enrolled,recall,0.5444,0.4973,0.5914
+XGBoost,S1,After semester 1,Enrolled,f1,0.5003,0.4664,0.5342
+XGBoost,S1,After semester 1,Graduate,precision,0.8206,0.8014,0.8399
+XGBoost,S1,After semester 1,Graduate,recall,0.8276,0.8065,0.8486
+XGBoost,S1,After semester 1,Graduate,f1,0.8239,0.8106,0.8372
+XGBoost,S2,After semester 2,Dropout,precision,0.8416,0.8086,0.8746
+XGBoost,S2,After semester 2,Dropout,recall,0.7476,0.7099,0.7853
+XGBoost,S2,After semester 2,Dropout,f1,0.7915,0.7603,0.8228
+XGBoost,S2,After semester 2,Enrolled,precision,0.5090,0.4714,0.5467
+XGBoost,S2,After semester 2,Enrolled,recall,0.5858,0.5400,0.6317
+XGBoost,S2,After semester 2,Enrolled,f1,0.5444,0.5069,0.5818
+XGBoost,S2,After semester 2,Graduate,precision,0.8439,0.8290,0.8587
+XGBoost,S2,After semester 2,Graduate,recall,0.8581,0.8324,0.8839
+XGBoost,S2,After semester 2,Graduate,f1,0.8508,0.8335,0.8681
+RandomForest,S0,At enrollment,Dropout,precision,0.6320,0.5977,0.6663
+RandomForest,S0,At enrollment,Dropout,recall,0.6356,0.5832,0.6880
+RandomForest,S0,At enrollment,Dropout,f1,0.6329,0.6011,0.6647
+RandomForest,S0,At enrollment,Enrolled,precision,0.3674,0.3293,0.4056
+RandomForest,S0,At enrollment,Enrolled,recall,0.3433,0.2985,0.3881
+RandomForest,S0,At enrollment,Enrolled,f1,0.3540,0.3196,0.3884
+RandomForest,S0,At enrollment,Graduate,precision,0.7169,0.6954,0.7384
+RandomForest,S0,At enrollment,Graduate,recall,0.7293,0.6951,0.7636
+RandomForest,S0,At enrollment,Graduate,f1,0.7227,0.7038,0.7415
+RandomForest,S1,After semester 1,Dropout,precision,0.8052,0.7654,0.8451
+RandomForest,S1,After semester 1,Dropout,recall,0.7177,0.6654,0.7699
+RandomForest,S1,After semester 1,Dropout,f1,0.7586,0.7151,0.8021
+RandomForest,S1,After semester 1,Enrolled,precision,0.4479,0.4073,0.4885
+RandomForest,S1,After semester 1,Enrolled,recall,0.4714,0.4314,0.5114
+RandomForest,S1,After semester 1,Enrolled,f1,0.4589,0.4232,0.4945
+RandomForest,S1,After semester 1,Graduate,precision,0.8030,0.7874,0.8186
+RandomForest,S1,After semester 1,Graduate,recall,0.8430,0.8200,0.8661
+RandomForest,S1,After semester 1,Graduate,f1,0.8224,0.8098,0.8350
+RandomForest,S2,After semester 2,Dropout,precision,0.8515,0.8079,0.8952
+RandomForest,S2,After semester 2,Dropout,recall,0.7282,0.6833,0.7732
+RandomForest,S2,After semester 2,Dropout,f1,0.7847,0.7456,0.8237
+RandomForest,S2,After semester 2,Enrolled,precision,0.4981,0.4298,0.5664
+RandomForest,S2,After semester 2,Enrolled,recall,0.5370,0.4686,0.6054
+RandomForest,S2,After semester 2,Enrolled,f1,0.5158,0.4531,0.5786
+RandomForest,S2,After semester 2,Graduate,precision,0.8221,0.8037,0.8406
+RandomForest,S2,After semester 2,Graduate,recall,0.8736,0.8432,0.9040
+RandomForest,S2,After semester 2,Graduate,f1,0.8469,0.8277,0.8661
+LogisticRegression,S0,At enrollment,Dropout,precision,0.6686,0.6368,0.7004
+LogisticRegression,S0,At enrollment,Dropout,recall,0.5925,0.5322,0.6527
+LogisticRegression,S0,At enrollment,Dropout,f1,0.6271,0.5897,0.6646
+LogisticRegression,S0,At enrollment,Enrolled,precision,0.3298,0.3059,0.3537
+LogisticRegression,S0,At enrollment,Enrolled,recall,0.5018,0.4608,0.5429
+LogisticRegression,S0,At enrollment,Enrolled,f1,0.3976,0.3727,0.4224
+LogisticRegression,S0,At enrollment,Graduate,precision,0.7460,0.7265,0.7654
+LogisticRegression,S0,At enrollment,Graduate,recall,0.6593,0.6281,0.6905
+LogisticRegression,S0,At enrollment,Graduate,f1,0.6997,0.6797,0.7196
+LogisticRegression,S1,After semester 1,Dropout,precision,0.8013,0.7666,0.8361
+LogisticRegression,S1,After semester 1,Dropout,recall,0.6992,0.6531,0.7453
+LogisticRegression,S1,After semester 1,Dropout,f1,0.7463,0.7112,0.7814
+LogisticRegression,S1,After semester 1,Enrolled,precision,0.4172,0.3854,0.4490
+LogisticRegression,S1,After semester 1,Enrolled,recall,0.5648,0.5203,0.6093
+LogisticRegression,S1,After semester 1,Enrolled,f1,0.4793,0.4484,0.5103
+LogisticRegression,S1,After semester 1,Graduate,precision,0.8298,0.8104,0.8492
+LogisticRegression,S1,After semester 1,Graduate,recall,0.7908,0.7653,0.8163
+LogisticRegression,S1,After semester 1,Graduate,f1,0.8096,0.7944,0.8248
+LogisticRegression,S2,After semester 2,Dropout,precision,0.8297,0.7917,0.8678
+LogisticRegression,S2,After semester 2,Dropout,recall,0.7356,0.6869,0.7842
+LogisticRegression,S2,After semester 2,Dropout,f1,0.7794,0.7405,0.8183
+LogisticRegression,S2,After semester 2,Enrolled,precision,0.4644,0.4289,0.5000
+LogisticRegression,S2,After semester 2,Enrolled,recall,0.6047,0.5584,0.6510
+LogisticRegression,S2,After semester 2,Enrolled,f1,0.5248,0.4907,0.5588
+LogisticRegression,S2,After semester 2,Graduate,precision,0.8560,0.8386,0.8734
+LogisticRegression,S2,After semester 2,Graduate,recall,0.8242,0.7903,0.8580
+LogisticRegression,S2,After semester 2,Graduate,f1,0.8394,0.8218,0.8571
+DecisionTree,S0,At enrollment,Dropout,precision,0.6511,0.6125,0.6898
+DecisionTree,S0,At enrollment,Dropout,recall,0.5465,0.4834,0.6095
+DecisionTree,S0,At enrollment,Dropout,f1,0.5926,0.5525,0.6328
+DecisionTree,S0,At enrollment,Enrolled,precision,0.2626,0.2378,0.2873
+DecisionTree,S0,At enrollment,Enrolled,recall,0.4525,0.3721,0.5329
+DecisionTree,S0,At enrollment,Enrolled,f1,0.3300,0.3036,0.3564
+DecisionTree,S0,At enrollment,Graduate,precision,0.7193,0.6917,0.7468
+DecisionTree,S0,At enrollment,Graduate,recall,0.6010,0.5299,0.6721
+DecisionTree,S0,At enrollment,Graduate,f1,0.6528,0.6132,0.6925
+DecisionTree,S1,After semester 1,Dropout,precision,0.7540,0.7112,0.7968
+DecisionTree,S1,After semester 1,Dropout,recall,0.6514,0.5757,0.7271
+DecisionTree,S1,After semester 1,Dropout,f1,0.6973,0.6481,0.7464
+DecisionTree,S1,After semester 1,Enrolled,precision,0.3570,0.3219,0.3921
+DecisionTree,S1,After semester 1,Enrolled,recall,0.5328,0.4738,0.5918
+DecisionTree,S1,After semester 1,Enrolled,f1,0.4263,0.3928,0.4599
+DecisionTree,S1,After semester 1,Graduate,precision,0.8129,0.7945,0.8313
+DecisionTree,S1,After semester 1,Graduate,recall,0.7370,0.7013,0.7727
+DecisionTree,S1,After semester 1,Graduate,f1,0.7727,0.7517,0.7938
+DecisionTree,S2,After semester 2,Dropout,precision,0.8442,0.7957,0.8928
+DecisionTree,S2,After semester 2,Dropout,recall,0.6691,0.6175,0.7206
+DecisionTree,S2,After semester 2,Dropout,f1,0.7455,0.7069,0.7841
+DecisionTree,S2,After semester 2,Enrolled,precision,0.3931,0.3475,0.4387
+DecisionTree,S2,After semester 2,Enrolled,recall,0.6142,0.5486,0.6797
+DecisionTree,S2,After semester 2,Enrolled,f1,0.4784,0.4309,0.5259
+DecisionTree,S2,After semester 2,Graduate,precision,0.8304,0.8096,0.8513
+DecisionTree,S2,After semester 2,Graduate,recall,0.7699,0.7303,0.8094
+DecisionTree,S2,After semester 2,Graduate,f1,0.7984,0.7782,0.8187
+KNN,S0,At enrollment,Dropout,precision,0.6155,0.5650,0.6660
+KNN,S0,At enrollment,Dropout,recall,0.5321,0.4766,0.5876
+KNN,S0,At enrollment,Dropout,f1,0.5700,0.5236,0.6164
+KNN,S0,At enrollment,Enrolled,precision,0.2996,0.2505,0.3487
+KNN,S0,At enrollment,Enrolled,recall,0.1711,0.1389,0.2033
+KNN,S0,At enrollment,Enrolled,f1,0.2176,0.1796,0.2556
+KNN,S0,At enrollment,Graduate,precision,0.6399,0.6179,0.6619
+KNN,S0,At enrollment,Graduate,recall,0.7932,0.7690,0.8175
+KNN,S0,At enrollment,Graduate,f1,0.7082,0.6901,0.7263
+KNN,S1,After semester 1,Dropout,precision,0.7708,0.7344,0.8073
+KNN,S1,After semester 1,Dropout,recall,0.6157,0.5705,0.6608
+KNN,S1,After semester 1,Dropout,f1,0.6842,0.6468,0.7215
+KNN,S1,After semester 1,Enrolled,precision,0.4000,0.3418,0.4582
+KNN,S1,After semester 1,Enrolled,recall,0.2304,0.1943,0.2666
+KNN,S1,After semester 1,Enrolled,f1,0.2919,0.2504,0.3333
+KNN,S1,After semester 1,Graduate,precision,0.6929,0.6789,0.7068
+KNN,S1,After semester 1,Graduate,recall,0.8874,0.8684,0.9063
+KNN,S1,After semester 1,Graduate,f1,0.7780,0.7674,0.7887
+KNN,S2,After semester 2,Dropout,precision,0.8166,0.7828,0.8504
+KNN,S2,After semester 2,Dropout,recall,0.6511,0.6160,0.6863
+KNN,S2,After semester 2,Dropout,f1,0.7242,0.6941,0.7544
+KNN,S2,After semester 2,Enrolled,precision,0.4845,0.4190,0.5500
+KNN,S2,After semester 2,Enrolled,recall,0.2898,0.2480,0.3315
+KNN,S2,After semester 2,Enrolled,f1,0.3616,0.3180,0.4052
+KNN,S2,After semester 2,Graduate,precision,0.7220,0.7089,0.7351
+KNN,S2,After semester 2,Graduate,recall,0.9193,0.9036,0.9350
+KNN,S2,After semester 2,Graduate,f1,0.8087,0.8002,0.8171

@@ -1,0 +1,55 @@
+column,class,mean,median,std,q25,q75
+Age at enrollment,Dropout,26.0690,23.0000,8.7040,19.0000,30.0000
+Age at enrollment,Enrolled,22.3690,20.0000,6.3027,19.0000,23.0000
+Age at enrollment,Graduate,21.7836,19.0000,6.6932,18.0000,21.0000
+Unemployment rate,Dropout,11.6164,11.1000,2.7683,9.4000,13.9000
+Unemployment rate,Enrolled,11.2725,11.1000,2.6281,9.4000,12.7000
+Unemployment rate,Graduate,11.6393,11.1000,2.6015,9.4000,13.9000
+Inflation rate,Dropout,1.2840,1.4000,1.4050,0.3000,2.6000
+Inflation rate,Enrolled,1.2117,1.4000,1.3734,0.3000,2.6000
+Inflation rate,Graduate,1.1979,0.6000,1.3711,0.3000,2.6000
+GDP,Dropout,-0.1509,0.3200,2.2518,-1.7000,1.7400
+GDP,Enrolled,0.0533,0.3200,2.3156,-1.7000,1.7900
+GDP,Graduate,0.0818,0.7900,2.2611,-1.7000,1.7900
+Previous qualification (grade),Dropout,131.1141,133.1000,12.8734,122.0000,137.0000
+Previous qualification (grade),Enrolled,131.2084,130.0000,12.8721,123.0000,139.0000
+Previous qualification (grade),Graduate,134.0827,133.1000,13.3421,126.0000,141.0000
+Admission grade,Dropout,124.9614,123.6000,15.1252,115.0000,133.0000
+Admission grade,Enrolled,125.5343,124.1000,13.7926,117.0000,133.2750
+Admission grade,Graduate,128.7944,127.4000,14.0714,119.7000,136.4000
+Curricular units 1st sem (credited),Dropout,0.6094,0.0000,2.1047,0.0000,0.0000
+Curricular units 1st sem (credited),Enrolled,0.5076,0.0000,1.7158,0.0000,0.0000
+Curricular units 1st sem (credited),Graduate,0.8474,0.0000,2.6861,0.0000,0.0000
+Curricular units 1st sem (enrolled),Dropout,5.8213,6.0000,2.3263,5.0000,6.0000
+Curricular units 1st sem (enrolled),Enrolled,5.9647,6.0000,1.9877,5.0000,6.0000
+Curricular units 1st sem (enrolled),Graduate,6.6695,6.0000,2.6646,6.0000,7.0000
+Curricular units 1st sem (evaluations),Dropout,7.7516,8.0000,4.9216,5.0000,11.0000
+Curricular units 1st sem (evaluations),Enrolled,9.3413,9.0000,3.4635,7.0000,11.0000
+Curricular units 1st sem (evaluations),Graduate,8.2766,8.0000,3.8099,6.0000,9.0000
+Curricular units 1st sem (approved),Dropout,2.5517,2.0000,2.8576,0.0000,4.0000
+Curricular units 1st sem (approved),Enrolled,4.3186,5.0000,2.2894,3.0000,6.0000
+Curricular units 1st sem (approved),Graduate,6.2322,6.0000,2.5834,5.0000,7.0000
+Curricular units 1st sem (grade),Dropout,7.2567,10.9286,6.0311,0.0000,12.2000
+Curricular units 1st sem (grade),Enrolled,11.1253,12.0000,3.6751,11.0000,12.8571
+Curricular units 1st sem (grade),Graduate,12.6437,13.0000,2.6990,12.1214,13.8571
+Curricular units 1st sem (without evaluations),Dropout,0.1921,0.0000,0.7946,0.0000,0.0000
+Curricular units 1st sem (without evaluations),Enrolled,0.1776,0.0000,0.7415,0.0000,0.0000
+Curricular units 1st sem (without evaluations),Graduate,0.0883,0.0000,0.5897,0.0000,0.0000
+Curricular units 2nd sem (credited),Dropout,0.4497,0.0000,1.6795,0.0000,0.0000
+Curricular units 2nd sem (credited),Enrolled,0.3589,0.0000,1.3290,0.0000,0.0000
+Curricular units 2nd sem (credited),Graduate,0.6668,0.0000,2.2117,0.0000,0.0000
+Curricular units 2nd sem (enrolled),Dropout,5.7804,6.0000,2.1082,5.0000,6.0000
+Curricular units 2nd sem (enrolled),Enrolled,5.9383,6.0000,1.8315,5.0000,6.0000
+Curricular units 2nd sem (enrolled),Graduate,6.6283,6.0000,2.2972,6.0000,8.0000
+Curricular units 2nd sem (evaluations),Dropout,7.1738,7.0000,4.8174,5.0000,10.0000
+Curricular units 2nd sem (evaluations),Enrolled,9.4358,9.0000,3.5666,8.0000,11.0000
+Curricular units 2nd sem (evaluations),Graduate,8.1421,8.0000,3.2459,6.0000,9.0000
+Curricular units 2nd sem (approved),Dropout,1.9402,0.0000,2.5737,0.0000,4.0000
+Curricular units 2nd sem (approved),Enrolled,4.0579,4.0000,2.1802,3.0000,5.0000
+Curricular units 2nd sem (approved),Graduate,6.1770,6.0000,2.2686,5.0000,7.0000
+Curricular units 2nd sem (grade),Dropout,5.8993,0.0000,6.1187,0.0000,11.8333
+Curricular units 2nd sem (grade),Enrolled,11.1174,12.0000,3.6012,11.0000,12.8182
+Curricular units 2nd sem (grade),Graduate,12.6973,13.0000,2.6856,12.1667,14.0000
+Curricular units 2nd sem (without evaluations),Dropout,0.2379,0.0000,0.9942,0.0000,0.0000
+Curricular units 2nd sem (without evaluations),Enrolled,0.1877,0.0000,0.7805,0.0000,0.0000
+Curricular units 2nd sem (without evaluations),Graduate,0.0806,0.0000,0.5229,0.0000,0.0000

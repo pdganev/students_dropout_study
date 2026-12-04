@@ -1,0 +1,37 @@
+column,group,mean_drop,min_drop,max_drop,mean_rank,n_models_top5,n_models_significant_positive,sign,drop_LogisticRegression,drop_KNN,drop_DecisionTree,drop_RandomForest,drop_XGBoost,drop_LightGBM
+Tuition fees up to date,Socio-economic,0.0201,0.0174,0.0255,1.1667,6,6,helps in all models,0.0218,0.0174,0.0202,0.0255,0.0183,0.0177
+Curricular units 2nd sem (approved),Semester 2,0.0186,0.0148,0.0293,1.8333,6,5,helps in all models,0.0155,0.0293,0.0198,0.0171,0.0148,0.0153
+Course,Academic at enrollment,0.0071,0.0025,0.0145,3.8333,6,0,helps in all models,0.0089,0.0145,0.0025,0.0044,0.0052,0.0075
+Curricular units 1st sem (approved),Semester 1,0.0061,0.0001,0.0122,5.6667,5,1,helps in all models,0.0067,0.0122,0.0001,0.0063,0.0063,0.0052
+Curricular units 1st sem (evaluations),Semester 1,0.0029,-0.0014,0.0077,13.3333,1,0,mixed,-0.0014,0.0077,0.0063,0.0020,0.0007,0.0019
+Curricular units 2nd sem (grade),Semester 2,0.0028,-0.0016,0.0118,14.1667,1,1,mixed,-0.0016,0.0118,0.0021,0.0023,0.0029,-0.0006
+Curricular units 2nd sem (evaluations),Semester 2,0.0027,-0.0026,0.0111,15.0000,1,0,mixed,0.0024,0.0111,-0.0026,0.0013,0.0018,0.0019
+Scholarship holder,Socio-economic,0.0016,-0.0012,0.0037,14.8333,0,0,mixed,0.0023,0.0008,-0.0012,0.0024,0.0037,0.0018
+Curricular units 2nd sem (enrolled),Semester 2,0.0016,-0.0011,0.0070,13.5000,1,0,mixed,-0.0011,0.0020,0.0010,0.0070,0.0008,0.0000
+Unemployment rate,Macroeconomic,0.0011,-0.0010,0.0036,15.6667,0,0,mixed,-0.0004,0.0036,0.0001,0.0010,0.0031,-0.0010
+Application mode,Academic at enrollment,0.0010,-0.0002,0.0026,16.3333,0,0,mixed,-0.0002,0.0013,-0.0002,0.0016,0.0009,0.0026
+Debtor,Socio-economic,0.0010,-0.0015,0.0025,14.1667,0,0,mixed,0.0016,-0.0015,0.0000,0.0025,0.0023,0.0009
+Gender,Demographic,0.0008,-0.0018,0.0075,21.0000,0,0,mixed,-0.0007,0.0075,0.0000,0.0001,-0.0004,-0.0018
+Previous qualification (grade),Academic at enrollment,0.0007,-0.0016,0.0025,18.0000,0,0,mixed,-0.0016,0.0025,0.0012,0.0014,-0.0005,0.0014
+Age at enrollment,Demographic,0.0007,-0.0023,0.0040,18.0000,1,0,mixed,-0.0005,-0.0023,0.0022,0.0007,-0.0002,0.0040
+Daytime/evening attendance,Academic at enrollment,0.0006,-0.0004,0.0025,16.0000,0,0,mixed,-0.0004,0.0006,0.0000,0.0025,0.0009,-0.0002
+Application order,Academic at enrollment,0.0005,-0.0022,0.0038,20.1667,0,0,mixed,-0.0020,0.0038,-0.0002,0.0033,-0.0022,0.0002
+GDP,Macroeconomic,0.0005,-0.0031,0.0044,21.5000,1,0,mixed,-0.0031,-0.0026,-0.0002,0.0022,0.0044,0.0022
+Mother's occupation,Socio-economic,0.0005,-0.0028,0.0022,18.1667,0,0,mixed,-0.0028,0.0012,0.0000,0.0022,0.0011,0.0011
+Admission grade,Academic at enrollment,0.0004,-0.0024,0.0027,20.0000,1,0,mixed,-0.0024,0.0014,0.0027,0.0008,0.0001,-0.0004
+Previous qualification,Academic at enrollment,0.0004,-0.0017,0.0025,16.8333,0,0,mixed,0.0005,0.0019,0.0000,0.0025,-0.0017,-0.0010
+Curricular units 1st sem (enrolled),Semester 1,0.0004,-0.0008,0.0031,20.0000,0,0,mixed,-0.0006,0.0000,-0.0002,0.0031,0.0007,-0.0008
+Inflation rate,Macroeconomic,0.0003,-0.0010,0.0018,18.6667,0,0,mixed,-0.0010,0.0011,0.0004,0.0018,-0.0004,-0.0002
+Displaced,Demographic,-0.0000,-0.0018,0.0015,20.6667,0,0,mixed,-0.0007,-0.0005,0.0000,0.0015,0.0015,-0.0018
+Curricular units 2nd sem (credited),Semester 2,-0.0001,-0.0021,0.0012,21.6667,0,0,mixed,-0.0021,-0.0018,0.0012,0.0012,0.0012,-0.0004
+Educational special needs,Socio-economic,-0.0002,-0.0022,0.0012,22.3333,0,0,mixed,-0.0011,0.0012,0.0000,0.0007,-0.0022,0.0000
+Marital status,Demographic,-0.0004,-0.0032,0.0018,22.3333,0,0,mixed,-0.0019,0.0013,0.0000,0.0018,-0.0032,-0.0003
+Curricular units 1st sem (credited),Semester 1,-0.0005,-0.0013,0.0013,22.8333,0,0,mixed,-0.0013,-0.0009,0.0002,-0.0010,0.0013,-0.0012
+International,Demographic,-0.0005,-0.0018,0.0018,22.3333,0,0,mixed,-0.0006,-0.0018,0.0000,0.0018,-0.0013,-0.0011
+Curricular units 2nd sem (without evaluations),Semester 2,-0.0005,-0.0015,0.0014,23.5000,0,0,mixed,-0.0006,-0.0015,0.0000,0.0014,-0.0011,-0.0013
+Curricular units 1st sem (without evaluations),Semester 1,-0.0008,-0.0025,0.0002,26.6667,0,0,mixed,-0.0025,-0.0001,0.0000,-0.0001,0.0002,-0.0023
+Curricular units 1st sem (grade),Semester 1,-0.0009,-0.0026,0.0008,26.1667,0,0,mixed,-0.0016,0.0008,0.0001,-0.0019,-0.0004,-0.0026
+Nacionality,Demographic,-0.0010,-0.0026,0.0000,26.0000,0,0,mixed,-0.0009,-0.0014,0.0000,-0.0000,-0.0026,-0.0012
+Father's qualification,Socio-economic,-0.0016,-0.0040,0.0011,27.0000,0,0,mixed,0.0011,-0.0033,0.0000,-0.0004,-0.0040,-0.0029
+Father's occupation,Socio-economic,-0.0016,-0.0058,0.0036,27.5000,0,0,mixed,-0.0011,-0.0033,-0.0010,0.0036,-0.0058,-0.0023
+Mother's qualification,Socio-economic,-0.0020,-0.0053,0.0026,26.1667,0,0,mixed,-0.0003,-0.0051,-0.0016,-0.0053,-0.0023,0.0026

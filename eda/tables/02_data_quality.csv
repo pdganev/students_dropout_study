@@ -1,0 +1,25 @@
+check,value,meaning
+rows,4424,students in the file
+missing_values,0,no NaN anywhere
+duplicate_rows,0,exact duplicate rows
+no_academic_record_rows,180,0 enrolled units in both semesters; all 12 academic fields are 0: True
+no_academic_record_Dropout,77,label mix of those rows - zeros are NOT a clean dropout signal
+no_academic_record_Enrolled,28,label mix of those rows - zeros are NOT a clean dropout signal
+no_academic_record_Graduate,75,label mix of those rows - zeros are NOT a clean dropout signal
+grade0_equals_approved0_1st,True,"grade is 0 exactly when no unit was approved - 0 means 'no average', not 'grade 0/20'"
+grade0_equals_approved0_2nd,True,"grade is 0 exactly when no unit was approved - 0 means 'no average', not 'grade 0/20'"
+international_equals_non_portuguese,True,International is just 'Nacionality != Portuguese' - same information twice
+distinct_values_Unemployment rate,10,"macro variables describe the YEAR, not the student"
+distinct_values_Inflation rate,9,"macro variables describe the YEAR, not the student"
+distinct_values_GDP,10,"macro variables describe the YEAR, not the student"
+positives_Educational special needs,51,rare binary flag
+positives_International,110,rare binary flag
+rare_levels_Marital status,2,levels with fewer than 10 students (of 6)
+rare_levels_Application mode,4,levels with fewer than 10 students (of 18)
+rare_levels_Course,0,levels with fewer than 10 students (of 17)
+rare_levels_Previous qualification,7,levels with fewer than 10 students (of 17)
+rare_levels_Nacionality,16,levels with fewer than 10 students (of 21)
+rare_levels_Mother's qualification,19,levels with fewer than 10 students (of 29)
+rare_levels_Father's qualification,22,levels with fewer than 10 students (of 34)
+rare_levels_Mother's occupation,18,levels with fewer than 10 students (of 32)
+rare_levels_Father's occupation,32,levels with fewer than 10 students (of 46)

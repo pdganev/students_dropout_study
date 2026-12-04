@@ -1,0 +1,7 @@
+model,train_macro_f1,validation_macro_f1,gap
+LightGBM,0.8766,0.7292,0.1474
+XGBoost,0.9214,0.7289,0.1925
+RandomForest,0.8834,0.7158,0.1676
+LogisticRegression,0.7646,0.7145,0.0501
+DecisionTree,0.6974,0.6741,0.0233
+KNN,0.7263,0.6315,0.0948

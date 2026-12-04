@@ -1,0 +1,37 @@
+column,group,measure,value
+Tuition fees up to date,Socio-economic,cramers_v,0.4310
+Scholarship holder,Socio-economic,cramers_v,0.3037
+Course,Academic at enrollment,cramers_v,0.2439
+Debtor,Socio-economic,cramers_v,0.2412
+Gender,Demographic,cramers_v,0.2287
+Application mode,Academic at enrollment,cramers_v,0.2211
+Mother's occupation,Socio-economic,cramers_v,0.1612
+Previous qualification,Academic at enrollment,cramers_v,0.1457
+Father's occupation,Socio-economic,cramers_v,0.1405
+Mother's qualification,Socio-economic,cramers_v,0.1353
+Father's qualification,Socio-economic,cramers_v,0.1341
+Displaced,Demographic,cramers_v,0.1123
+Daytime/evening attendance,Academic at enrollment,cramers_v,0.0778
+Marital status,Demographic,cramers_v,0.0777
+Nacionality,Demographic,cramers_v,0.0257
+International,Demographic,cramers_v,0.0000
+Educational special needs,Socio-economic,cramers_v,0.0000
+Curricular units 2nd sem (approved),Semester 2,epsilon_squared,0.4278
+Curricular units 1st sem (approved),Semester 1,epsilon_squared,0.3531
+Curricular units 2nd sem (grade),Semester 2,epsilon_squared,0.3144
+Curricular units 1st sem (grade),Semester 1,epsilon_squared,0.2474
+Age at enrollment,Demographic,epsilon_squared,0.0848
+Curricular units 2nd sem (enrolled),Semester 2,epsilon_squared,0.0612
+Curricular units 1st sem (enrolled),Semester 1,epsilon_squared,0.0558
+Curricular units 2nd sem (evaluations),Semester 2,epsilon_squared,0.0414
+Curricular units 1st sem (evaluations),Semester 1,epsilon_squared,0.0295
+Admission grade,Academic at enrollment,epsilon_squared,0.0166
+Previous qualification (grade),Academic at enrollment,epsilon_squared,0.0144
+Application order,Academic at enrollment,epsilon_squared,0.0107
+Curricular units 2nd sem (without evaluations),Semester 2,epsilon_squared,0.0088
+Curricular units 1st sem (without evaluations),Semester 1,epsilon_squared,0.0074
+GDP,Macroeconomic,epsilon_squared,0.0033
+Unemployment rate,Macroeconomic,epsilon_squared,0.0029
+Curricular units 2nd sem (credited),Semester 2,epsilon_squared,0.0016
+Inflation rate,Macroeconomic,epsilon_squared,0.0006
+Curricular units 1st sem (credited),Semester 1,epsilon_squared,0.0005
